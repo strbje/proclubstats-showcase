@@ -4,7 +4,7 @@
 
 A captain choosing a central midfielder needs to know what that player does with the ball and how often the team relies on them defensively. A season total or a goals leaderboard answers only part of that question. ProClubStats brings match history, positional comparisons and league context together. Players can also build Fantasy squads from the same competitions or register for a community draft.
 
-[Open ProClubStats](https://proclubstats.ru) · [See the interface](gallery.md) · [Read the product cases](https://github.com/strbje/product-case-studies)
+[Open ProClubStats](https://proclubstats.ru) · [See the interface](gallery.md) · [Team and player reviews](reviews.md) · [Read the product cases](https://github.com/strbje/product-case-studies)
 
 ![English ProClubStats home screen with player and team search](media/home-en.png)
 
