@@ -15,11 +15,9 @@ The final step opens an editable message draft in an external messaging client. 
 
 ## Evidence and verification
 
-The merged implementation is documented in [private product delivery PR #1572](https://github.com/strbje/virtual-football-stats/pull/1572); this link is retained here only as an internal source reference and is not part of the public portfolio content.
+The merged implementation was checked in a browser using both English and Russian interfaces. The recorded acceptance run passed 10/10 scenarios at 390px and 1440px. Tests cover navigation between the Analytics area and review pages, sample PDF availability, editable request drafts, both requester types, nickname prefill and editing, and optional text containing non-ASCII and special characters.
 
-The merged PR records 10/10 browser scenarios passing at 390px and 1440px across English and Russian. Tests cover navigation between the Analytics area and review pages, sample PDF availability, editable request drafts, both requester types, nickname prefill and editing, and optional text containing non-ASCII and special characters.
-
-The PR also records earlier checks for the team-review implementation: type checking, production build, targeted tests and four browser checks. The combined merged change did not receive a new full production build, and the player-profile entry point was verified by code inspection rather than a fresh end-to-end browser run. These limits should not be read as a deployment or production-usage claim.
+The team-review implementation also had earlier checks for type checking, production build, targeted tests and four browser checks. The combined change did not receive a new full production build, and the player-profile entry point was verified by code inspection rather than a fresh end-to-end browser run. These limits should not be read as a deployment or production-usage claim.
 
 ## Metric example: interpretation
 
