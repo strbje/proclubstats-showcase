@@ -2,6 +2,10 @@
 
 These are browser captures of the actual application running with synthetic fixtures. Names, results, valuations and scores shown here belong to the fixtures. The home, scouting and Fantasy screenshots were captured on 8 October 2026. The ranking images come from later browser checks of the season-ranking interface.
 
+## Verified updates
+
+[Read the 10–13 December 2026 product update](updates/2026-12-14.md) for verified ranking-publication rules, team play-style definitions, open-session workflows and the pair-coordination module. The note separates implementation evidence from deployment and production-usage claims.
+
 ## Player analysis
 
 A captain can inspect the role profile, the statistical basis for an evaluation and the coverage behind it. The English interface retains a position abbreviation in Russian in this fixture.
